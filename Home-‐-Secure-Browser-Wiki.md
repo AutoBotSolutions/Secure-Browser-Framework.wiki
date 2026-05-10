@@ -1,17 +1,6 @@
 Welcome to the Secure Browser project wiki. This is the central hub for all documentation, guides, and resources for the Secure Browser framework.
 
-## 📚 Quick Navigation
-
-- **[Quick Start Guide](quick_start.md)** - Get up and running with Secure Browser in minutes
-- **[Installation Guide](installation.md)** - Detailed installation instructions for all platforms
-- **[Features Overview](features.md)** - Explore security features and browser backends
-- **[Configuration Guide](configuration.md)** - Customize your browser settings
-- **[Troubleshooting](troubleshooting.md)** - Solutions to common issues
-- **[Development Guide](development.md)** - Contribute to the project
-- **[API Documentation](api.md)** - API reference for developers
-- **[Architecture Documentation](architecture.md)** - System design and architecture
-
-## 🎯 What is Secure Browser?
+## What is Secure Browser?
 
 Secure Browser is a Python-based web browser framework that provides multiple browser backends with advanced security features. It's designed for users who prioritize security, privacy, and control over their browsing experience.
 
